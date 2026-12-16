@@ -13,7 +13,11 @@ E-commerce web project built with **Node.js, Express, Mongoose (MongoDB Atlas)**
 ├── controllers/   productController.js
 ├── routes/        pageRoutes.js (pages), productRoutes.js (API)
 ├── views/         index, shirts, shoes, caps, feedback (.html)
-├── public/        app.js (frontend logic)
+├── public/
+│   └── js/        api.js (shared helpers + fetch), products.js (product pages entry),
+│                  product-render.js (read), product-create.js, product-edit.js,
+│                  product-delete.js, feedback.js (feedback page)
+├── .env           MONGODB_URI and PORT (not uploaded to Git, see .env.example)
 ├── server.js      app entry point
 └── seed.js        sample data
 ```
