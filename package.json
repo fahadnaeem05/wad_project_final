@@ -1,0 +1,16 @@
+{
+  "name": "nike-sport",
+  "version": "1.0.0",
+  "description": "Nike Sport e-commerce project using Express, Mongoose and MVC architecture.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "seed": "node seed.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mongoose": "^8.5.0"
+  }
+}

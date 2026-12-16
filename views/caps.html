@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caps | Nike Sport</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white text-black">
+    <div class="bg-gray-100 text-center py-2 text-xs tracking-wide">FREE DELIVERY ON SELECTED ORDERS</div>
+    <header class="flex flex-wrap items-center justify-between gap-4 px-6 md:px-12 py-5 border-b border-gray-200">
+        <a href="/" class="text-3xl font-black italic tracking-tighter">Nike</a>
+        <nav class="flex flex-wrap gap-5 text-sm font-semibold">
+            <a href="/" class="hover:underline">Home</a>
+            <a href="/shirts" class="hover:underline">Shirts</a>
+            <a href="/shoes" class="hover:underline">Shoes</a>
+            <a href="/caps" class="hover:underline">Caps</a>
+            <a href="/feedback" class="hover:underline">Feedback</a>
+        </nav>
+    </header>
+    <main class="px-6 md:px-12 py-12 md:py-16">
+        <p class="text-xs font-bold tracking-[.25em] text-gray-500">NIKE SPORT / COLLECTION</p>
+        <h1 class="text-5xl md:text-7xl font-black tracking-tight mt-4">CAPS.</h1>
+        <p class="text-gray-600 mt-4 max-w-xl">Finishing touches for your everyday rotation.</p>
+        <div id="productGrid" data-category="caps" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-12 mt-10"></div>
+
+        <section class="mt-16 border-t border-gray-200 pt-10">
+            <p class="text-xs font-bold tracking-[.25em] text-gray-500">STORE MANAGEMENT</p>
+            <h2 class="text-3xl font-black mt-3">MANAGE PRODUCTS.</h2>
+            <p class="text-sm text-gray-600 mt-2">Add a product or use the Edit and Delete controls on a product card.</p>
+            <form id="productForm" class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-4 bg-gray-50 border rounded-xl p-5">
+                <input type="hidden" id="productId">
+                <input id="productName" required maxlength="100" placeholder="Product name" class="border rounded-lg p-3 bg-white">
+                <input id="productDesc" required maxlength="250" placeholder="Description" class="border rounded-lg p-3 bg-white">
+                <input id="productPrice" required type="number" min="0" step="1" placeholder="Price (Rs.)" class="border rounded-lg p-3 bg-white">
+                <input id="productImg" required type="url" placeholder="Image URL (https://...)" class="border rounded-lg p-3 bg-white">
+                <select id="productCategory" required class="border rounded-lg p-3 bg-white md:col-span-2">
+                    <option value="shirts" >Shirts</option>
+                    <option value="shoes" >Shoes</option>
+                    <option value="caps" selected>Caps</option>
+                </select>
+                <div class="flex flex-wrap gap-3 md:col-span-2">
+                    <button id="productSubmit" type="submit" class="bg-black text-white rounded-full px-7 py-3 font-semibold hover:bg-gray-700">Add product</button>
+                    <button id="cancelEdit" type="button" class="hidden border border-black rounded-full px-7 py-3 font-semibold">Cancel edit</button>
+                </div>
+                <p id="productFormMessage" role="status" class="text-sm md:col-span-2"></p>
+            </form>
+        </section>
+        <a href="/" class="inline-block mt-14 underline font-semibold">&larr; Back to home</a>
+    </main>
+    <footer class="border-t p-6 text-center text-xs text-gray-500"><p>copyrights@Nike Sport student project &middot; Not affiliated with Nike, Inc.</p></footer>
+    <script type="module" src="/js/products.js"></script>
+</body>
+</html>
